@@ -1,2 +1,2 @@
-### ## > > Hi! Class ^.^    
-### ## > > High Class!!
+Hi! Class ^.^   
+High Class!!
